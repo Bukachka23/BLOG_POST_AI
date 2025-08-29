@@ -1,0 +1,16 @@
+# API Framework
+flask==3.1.2
+uvicorn==0.35.0
+
+# Configuration
+pydantic==2.11.7
+pydantic-settings==2.10.1
+python-dotenv==1.1.1
+
+# AI Content Generation
+openai==1.102.0
+
+# Storage Adapters
+gspread==6.2.1
+google-auth==2.40.3
+requests==2.32.5
